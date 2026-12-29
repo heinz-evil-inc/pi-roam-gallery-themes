@@ -14,6 +14,8 @@ git:github.com/heinz-evil-inc/pi-roam-gallery-themes@stable
 
 Then click the palette in the top bar. It needs Pi Roam 1.12 or later. `stable` moves only when a version is released.
 
+Where Pi Roam runs on a Node that comes with npm, `npm:pi-roam-gallery-themes` works too. The Mac app has none, so use the line above there.
+
 ## What it does
 
 - **15 classics:** Catppuccin, Dracula, Everforest, GitHub, Gruvbox, Nord, One Dark Pro, Rosé Pine, Solarized and Tokyo Night.
