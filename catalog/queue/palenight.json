@@ -1,0 +1,19 @@
+{
+	"id": "palenight",
+	"name": "Palenight",
+	"scheme": "dark",
+	"release": "2027-01-07",
+	"art": "wheat",
+	"colors": {
+		"base": "#292d3e",
+		"panel": "#32374d",
+		"side": "#292d3e",
+		"ink": "#bfc7d5",
+		"muted": "#9ca1bb",
+		"accent": "#c792ea",
+		"second": "#82aaff",
+		"gold": "#c3e88d"
+	},
+	"source": "https://github.com/whizkydee/vscode-palenight-theme",
+	"license": "MIT"
+}

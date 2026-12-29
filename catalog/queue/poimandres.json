@@ -1,0 +1,19 @@
+{
+	"id": "poimandres",
+	"name": "Poimandres",
+	"scheme": "dark",
+	"release": "2027-01-14",
+	"art": "sea",
+	"colors": {
+		"base": "#1b1e28",
+		"panel": "#303340",
+		"side": "#1b1e28",
+		"ink": "#e4f0fb",
+		"muted": "#979bb5",
+		"accent": "#5de4c7",
+		"second": "#add7ff",
+		"gold": "#fffac2"
+	},
+	"source": "https://github.com/drcmda/poimandres-theme",
+	"license": "MIT"
+}

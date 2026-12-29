@@ -1,0 +1,19 @@
+{
+	"id": "monokai",
+	"name": "Monokai",
+	"scheme": "dark",
+	"release": "2027-01-07",
+	"art": "nocturne",
+	"colors": {
+		"base": "#272822",
+		"panel": "#414339",
+		"side": "#1e1f1c",
+		"ink": "#f8f8f2",
+		"muted": "#b0aea0",
+		"accent": "#fc8ab3",
+		"second": "#66d9ef",
+		"gold": "#e6db74"
+	},
+	"source": "https://github.com/microsoft/vscode",
+	"license": "MIT"
+}

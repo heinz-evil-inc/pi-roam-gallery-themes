@@ -1,0 +1,19 @@
+{
+	"id": "aura",
+	"name": "Aura",
+	"scheme": "dark",
+	"release": "2027-01-14",
+	"art": "nocturne",
+	"colors": {
+		"base": "#15141b",
+		"panel": "#29263c",
+		"side": "#110f18",
+		"ink": "#edecee",
+		"muted": "#909090",
+		"accent": "#a277ff",
+		"second": "#82e2ff",
+		"gold": "#ffca85"
+	},
+	"source": "https://github.com/daltonmenezes/aura-theme",
+	"license": "MIT"
+}

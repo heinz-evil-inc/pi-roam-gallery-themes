@@ -1,0 +1,19 @@
+{
+	"id": "flexoki-dark",
+	"name": "Flexoki Dark",
+	"scheme": "dark",
+	"release": "2027-01-07",
+	"art": "nocturne",
+	"colors": {
+		"base": "#100f0f",
+		"panel": "#282726",
+		"side": "#1c1b1a",
+		"ink": "#cecdc3",
+		"muted": "#918f8a",
+		"accent": "#db7330",
+		"second": "#5a94c6",
+		"gold": "#d0a215"
+	},
+	"source": "https://github.com/kepano/flexoki",
+	"license": "MIT"
+}

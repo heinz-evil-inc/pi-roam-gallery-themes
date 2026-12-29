@@ -1,0 +1,19 @@
+{
+	"id": "ayu-mirage",
+	"name": "Ayu Mirage",
+	"scheme": "dark",
+	"release": "2027-01-07",
+	"art": "storm",
+	"colors": {
+		"base": "#242936",
+		"panel": "#282e3b",
+		"side": "#1f2430",
+		"ink": "#cccac2",
+		"muted": "#8b96a5",
+		"accent": "#ffcc66",
+		"second": "#5ccfe6",
+		"gold": "#d5ff80"
+	},
+	"source": "https://github.com/ayu-theme/vscode-ayu",
+	"license": "MIT"
+}

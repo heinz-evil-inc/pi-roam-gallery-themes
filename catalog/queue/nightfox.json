@@ -1,0 +1,19 @@
+{
+	"id": "nightfox",
+	"name": "Nightfox",
+	"scheme": "dark",
+	"release": "2027-01-14",
+	"art": "storm",
+	"colors": {
+		"base": "#192330",
+		"panel": "#212e3f",
+		"side": "#131a24",
+		"ink": "#cdcecf",
+		"muted": "#8c97a5",
+		"accent": "#719cd6",
+		"second": "#63cdcf",
+		"gold": "#dbc074"
+	},
+	"source": "https://github.com/EdenEast/nightfox.nvim",
+	"license": "MIT"
+}

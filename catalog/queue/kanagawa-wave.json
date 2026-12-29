@@ -1,0 +1,19 @@
+{
+	"id": "kanagawa-wave",
+	"name": "Kanagawa Wave",
+	"scheme": "dark",
+	"release": "2027-01-07",
+	"art": "wave",
+	"colors": {
+		"base": "#1f1f28",
+		"panel": "#2a2a37",
+		"side": "#16161d",
+		"ink": "#dcd7ba",
+		"muted": "#94938d",
+		"accent": "#9d89be",
+		"second": "#7e9cd8",
+		"gold": "#98bb6c"
+	},
+	"source": "https://github.com/rebelot/kanagawa.nvim",
+	"license": "MIT"
+}

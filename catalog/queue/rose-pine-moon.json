@@ -1,0 +1,19 @@
+{
+	"id": "rose-pine-moon",
+	"name": "Rosé Pine Moon",
+	"scheme": "dark",
+	"release": "2026-12-31",
+	"art": "wheat",
+	"colors": {
+		"base": "#232136",
+		"panel": "#393552",
+		"side": "#2a273f",
+		"ink": "#e0def4",
+		"muted": "#a4a1b9",
+		"accent": "#ea9a97",
+		"second": "#9ccfd8",
+		"gold": "#f6c177"
+	},
+	"source": "https://github.com/rose-pine/vscode",
+	"license": "MIT"
+}

@@ -1,0 +1,19 @@
+{
+	"id": "sonokai",
+	"name": "Sonokai",
+	"scheme": "dark",
+	"release": "2027-01-14",
+	"art": "storm",
+	"colors": {
+		"base": "#2c2e34",
+		"panel": "#33353f",
+		"side": "#222327",
+		"ink": "#e2e2e3",
+		"muted": "#9b9fa8",
+		"accent": "#fc708c",
+		"second": "#76cce0",
+		"gold": "#e7c664"
+	},
+	"source": "https://github.com/sainnhe/sonokai",
+	"license": "MIT"
+}

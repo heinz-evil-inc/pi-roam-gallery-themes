@@ -1,0 +1,19 @@
+{
+	"id": "light-owl",
+	"name": "Light Owl",
+	"scheme": "light",
+	"release": "2027-01-07",
+	"art": "lilies",
+	"colors": {
+		"base": "#fbfbfb",
+		"panel": "#f0f0f0",
+		"side": "#f0f0f0",
+		"ink": "#403f53",
+		"muted": "#676c78",
+		"accent": "#964abf",
+		"second": "#2072ac",
+		"gold": "#a55453"
+	},
+	"source": "https://github.com/sdras/night-owl-vscode-theme",
+	"license": "MIT"
+}

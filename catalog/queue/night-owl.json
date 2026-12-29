@@ -1,0 +1,19 @@
+{
+	"id": "night-owl",
+	"name": "Night Owl",
+	"scheme": "dark",
+	"release": "2027-01-07",
+	"art": "nocturne",
+	"colors": {
+		"base": "#011627",
+		"panel": "#0b2942",
+		"side": "#01111d",
+		"ink": "#d6deeb",
+		"muted": "#7993a8",
+		"accent": "#c792ea",
+		"second": "#82aaff",
+		"gold": "#ecc48d"
+	},
+	"source": "https://github.com/sdras/night-owl-vscode-theme",
+	"license": "MIT"
+}

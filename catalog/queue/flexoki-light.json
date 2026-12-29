@@ -1,0 +1,19 @@
+{
+	"id": "flexoki-light",
+	"name": "Flexoki Light",
+	"scheme": "light",
+	"release": "2027-01-07",
+	"art": "wheat",
+	"colors": {
+		"base": "#fffcf0",
+		"panel": "#f2f0e5",
+		"side": "#f2f0e5",
+		"ink": "#100f0f",
+		"muted": "#6d6c67",
+		"accent": "#b44f14",
+		"second": "#205ea6",
+		"gold": "#876601"
+	},
+	"source": "https://github.com/kepano/flexoki",
+	"license": "MIT"
+}

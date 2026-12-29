@@ -1,0 +1,19 @@
+{
+	"id": "papercolor-light",
+	"name": "PaperColor Light",
+	"scheme": "light",
+	"release": "2027-01-14",
+	"art": "wheat",
+	"colors": {
+		"base": "#eeeeee",
+		"panel": "#e4e4e4",
+		"side": "#d0d0d0",
+		"ink": "#444444",
+		"muted": "#595959",
+		"accent": "#ac006c",
+		"second": "#005f87",
+		"gold": "#446100"
+	},
+	"source": "https://github.com/NLKNguyen/papercolor-theme",
+	"license": "MIT"
+}

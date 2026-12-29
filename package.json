@@ -52,6 +52,7 @@
 	"scripts": {
 		"check": "tsc -p . && pi-roam plugin check .",
 		"test": "node --test \"test/*.test.ts\"",
-		"catalog": "node scripts/catalog.ts"
+		"catalog": "node scripts/catalog.ts",
+		"release-themes": "node scripts/release.ts"
 	}
 }

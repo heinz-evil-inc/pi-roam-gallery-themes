@@ -15,3 +15,7 @@ A theme added here reaches everybody's gallery within about a day of being merge
 `art` is optional: `wave`, `storm`, `lilies`, `wheat`, `nocturne`, `sea` or `none`.
 
 Only add palettes you made or may share. For somebody else's, name them and their license in the pull request.
+
+## Themes on a schedule
+
+A file in `catalog/queue` goes out by itself on the day in its `release` field: the "Release queued themes" workflow looks once a day. It takes the same form, with `release` in the place of `added`. To hold a theme back, change its day or delete the file.

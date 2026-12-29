@@ -1,0 +1,19 @@
+{
+	"id": "kanagawa-lotus",
+	"name": "Kanagawa Lotus",
+	"scheme": "light",
+	"release": "2027-01-07",
+	"art": "wave",
+	"colors": {
+		"base": "#f2ecbc",
+		"panel": "#e7dba0",
+		"side": "#e4d794",
+		"ink": "#545464",
+		"muted": "#5e5d57",
+		"accent": "#624c83",
+		"second": "#445c88",
+		"gold": "#506338"
+	},
+	"source": "https://github.com/rebelot/kanagawa.nvim",
+	"license": "MIT"
+}

@@ -1,0 +1,19 @@
+{
+	"id": "vesper",
+	"name": "Vesper",
+	"scheme": "dark",
+	"release": "2027-01-14",
+	"art": "nocturne",
+	"colors": {
+		"base": "#101010",
+		"panel": "#232323",
+		"side": "#101010",
+		"ink": "#ffffff",
+		"muted": "#a0a0a0",
+		"accent": "#ffc799",
+		"second": "#99ffe4",
+		"gold": "#ffcfa8"
+	},
+	"source": "https://github.com/raunofreiberg/vesper",
+	"license": "MIT"
+}

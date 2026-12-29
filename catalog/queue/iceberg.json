@@ -1,0 +1,19 @@
+{
+	"id": "iceberg",
+	"name": "Iceberg",
+	"scheme": "dark",
+	"release": "2027-01-14",
+	"art": "sea",
+	"colors": {
+		"base": "#161821",
+		"panel": "#1e2132",
+		"side": "#0f1117",
+		"ink": "#c6c8d1",
+		"muted": "#868a9e",
+		"accent": "#84a0c6",
+		"second": "#89b8c2",
+		"gold": "#b4be82"
+	},
+	"source": "https://github.com/cocopon/iceberg.vim",
+	"license": "MIT"
+}

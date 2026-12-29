@@ -1,0 +1,19 @@
+{
+	"id": "moonlight",
+	"name": "Moonlight",
+	"scheme": "dark",
+	"release": "2027-01-14",
+	"art": "nocturne",
+	"colors": {
+		"base": "#222436",
+		"panel": "#2f334d",
+		"side": "#1e2030",
+		"ink": "#c8d3f5",
+		"muted": "#8d99d6",
+		"accent": "#c4a2ff",
+		"second": "#7cafff",
+		"gold": "#c3e88d"
+	},
+	"source": "https://github.com/atomiks/moonlight-vscode-theme",
+	"license": "MIT"
+}

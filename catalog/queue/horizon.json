@@ -1,0 +1,19 @@
+{
+	"id": "horizon",
+	"name": "Horizon",
+	"scheme": "dark",
+	"release": "2027-01-07",
+	"art": "wheat",
+	"colors": {
+		"base": "#1c1e26",
+		"panel": "#232530",
+		"side": "#1a1c23",
+		"ink": "#d5d8da",
+		"muted": "#898ca9",
+		"accent": "#ea5d7d",
+		"second": "#26bbd9",
+		"gold": "#fab795"
+	},
+	"source": "https://github.com/jolaleye/horizon-theme-vscode",
+	"license": "MIT"
+}

@@ -1,0 +1,19 @@
+{
+	"id": "cobalt2",
+	"name": "Cobalt2",
+	"scheme": "dark",
+	"release": "2027-01-07",
+	"art": "wave",
+	"colors": {
+		"base": "#193549",
+		"panel": "#1f4662",
+		"side": "#15232d",
+		"ink": "#ffffff",
+		"muted": "#afafaf",
+		"accent": "#ffc600",
+		"second": "#9effff",
+		"gold": "#3ad900"
+	},
+	"source": "https://github.com/wesbos/cobalt2-vscode",
+	"license": "MIT"
+}

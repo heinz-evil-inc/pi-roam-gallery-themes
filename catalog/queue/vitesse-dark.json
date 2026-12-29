@@ -1,0 +1,19 @@
+{
+	"id": "vitesse-dark",
+	"name": "Vitesse Dark",
+	"scheme": "dark",
+	"release": "2027-01-14",
+	"art": "lilies",
+	"colors": {
+		"base": "#121212",
+		"panel": "#181818",
+		"side": "#121212",
+		"ink": "#dbd7ca",
+		"muted": "#758575",
+		"accent": "#4d9375",
+		"second": "#5eaab5",
+		"gold": "#c98a7d"
+	},
+	"source": "https://github.com/antfu/vscode-theme-vitesse",
+	"license": "MIT"
+}

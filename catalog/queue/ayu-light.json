@@ -1,0 +1,19 @@
+{
+	"id": "ayu-light",
+	"name": "Ayu Light",
+	"scheme": "light",
+	"release": "2027-01-07",
+	"art": "wheat",
+	"colors": {
+		"base": "#fcfcfc",
+		"panel": "#fafafa",
+		"side": "#f8f9fa",
+		"ink": "#5c6166",
+		"muted": "#727375",
+		"accent": "#a06410",
+		"second": "#3a7a90",
+		"gold": "#5e7d00"
+	},
+	"source": "https://github.com/ayu-theme/vscode-ayu",
+	"license": "MIT"
+}

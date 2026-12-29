@@ -1,0 +1,19 @@
+{
+	"id": "vitesse-light",
+	"name": "Vitesse Light",
+	"scheme": "light",
+	"release": "2027-01-14",
+	"art": "lilies",
+	"colors": {
+		"base": "#ffffff",
+		"panel": "#f7f7f7",
+		"side": "#ffffff",
+		"ink": "#393a34",
+		"muted": "#6a726a",
+		"accent": "#1e754f",
+		"second": "#287e72",
+		"gold": "#a35f50"
+	},
+	"source": "https://github.com/antfu/vscode-theme-vitesse",
+	"license": "MIT"
+}

@@ -1,0 +1,19 @@
+{
+	"id": "synthwave-84",
+	"name": "SynthWave '84",
+	"scheme": "dark",
+	"release": "2027-01-07",
+	"art": "sea",
+	"colors": {
+		"base": "#262335",
+		"panel": "#34294f",
+		"side": "#241b2f",
+		"ink": "#ffffff",
+		"muted": "#8e94c2",
+		"accent": "#ff7edb",
+		"second": "#36f9f6",
+		"gold": "#fede5d"
+	},
+	"source": "https://github.com/robb0wen/synthwave-vscode",
+	"license": "MIT"
+}
