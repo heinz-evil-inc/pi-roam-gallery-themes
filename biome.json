@@ -1,0 +1,1 @@
+{ "css": { "parser": { "cssModules": true } }, "formatter": { "lineWidth": 120 } }

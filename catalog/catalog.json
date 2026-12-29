@@ -1,0 +1,56 @@
+{
+	"format": 1,
+	"themes": [
+		{
+			"id": "harbor-rain",
+			"name": "Harbor Rain",
+			"scheme": "dark",
+			"added": "2026-12-28",
+			"art": "nocturne",
+			"colors": {
+				"base": "#14202b",
+				"panel": "#1f2f3d",
+				"side": "#0f1922",
+				"ink": "#e4eef5",
+				"muted": "#8c9aa6",
+				"accent": "#ff8f6b",
+				"second": "#7ad0e0",
+				"gold": "#f2cf7f"
+			}
+		},
+		{
+			"id": "morning-paper",
+			"name": "Morning Paper",
+			"scheme": "light",
+			"added": "2026-12-28",
+			"art": "wheat",
+			"colors": {
+				"base": "#f8f6f1",
+				"panel": "#eceae2",
+				"side": "#f2efe8",
+				"ink": "#26282b",
+				"muted": "#5f6368",
+				"accent": "#a8412f",
+				"second": "#2b5f86",
+				"gold": "#7a5a12"
+			}
+		},
+		{
+			"id": "olive-grove",
+			"name": "Olive Grove",
+			"scheme": "dark",
+			"added": "2026-12-28",
+			"art": "lilies",
+			"colors": {
+				"base": "#20231a",
+				"panel": "#2d3124",
+				"side": "#191c14",
+				"ink": "#ecebdc",
+				"muted": "#a9aa92",
+				"accent": "#d8b45a",
+				"second": "#9cc3a0",
+				"gold": "#e39a76"
+			}
+		}
+	]
+}

@@ -1,0 +1,76 @@
+/* The page's own few filled areas let the picture through; what is read or typed in stays solid. */
+.on {
+	background: var(--gallery-base);
+}
+.on body {
+	background: transparent;
+}
+.on [data-frame][data-area] {
+	background: transparent;
+	isolation: isolate;
+}
+.on [data-title-bar] {
+	background: color-mix(in oklab, var(--gallery-base) 72%, transparent);
+}
+.on [data-coding-sidebar] {
+	background: color-mix(in oklab, var(--gallery-side) 80%, transparent);
+}
+.on [data-pane-tabs] {
+	background: color-mix(in oklab, var(--gallery-panel) 78%, transparent);
+}
+
+.picture {
+	position: fixed;
+	inset: 0;
+	z-index: -1;
+	pointer-events: none;
+	background-repeat: no-repeat;
+	background-position: center bottom;
+	background-size: cover;
+	opacity: var(--home);
+	transition: opacity 240ms ease;
+	animation: appear 900ms ease;
+}
+@keyframes appear {
+	from {
+		opacity: 0;
+	}
+}
+.picture[data-place="right"] {
+	background-position: right 2rem bottom;
+	background-size: auto min(80vh, 900px);
+}
+.picture[data-place="center"] {
+	background-position: center;
+	background-size: contain;
+}
+:global(body):has([data-transcript-scroller]) .picture {
+	opacity: var(--chat);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.picture {
+		transition: none;
+		animation: none;
+	}
+}
+@media (forced-colors: active) {
+	.picture {
+		display: none;
+	}
+}
+
+/* The theme button beside the account. A bar that shares its row with an app's tabs has its items there already. */
+.right [data-title-bar]:not([data-top-bar="row"]) > [data-title-bar-slot="items"]:has([data-gallery-themes-open]) {
+	display: contents;
+}
+.right [data-title-bar]:not([data-top-bar="row"]) [data-title-bar-item]:has([data-gallery-themes-open]) {
+	order: 1;
+	margin-inline-start: auto;
+}
+.right
+	[data-title-bar]:not([data-top-bar="row"]):has([data-title-bar-item] [data-gallery-themes-open])
+	> [data-title-bar-slot="end"] {
+	order: 2;
+	margin-inline-start: 0;
+}

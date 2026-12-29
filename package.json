@@ -1,0 +1,57 @@
+{
+	"name": "pi-roam-gallery-themes",
+	"version": "1.0.0",
+	"description": "Classic themes, museum art and your own images for Pi Roam, with VS Code theme import and new themes that arrive without updating.",
+	"keywords": [
+		"pi-roam-plugin",
+		"pi-roam",
+		"pi",
+		"theme",
+		"themes",
+		"dark-theme",
+		"wallpaper",
+		"vscode-theme",
+		"catppuccin",
+		"dracula",
+		"nord",
+		"gruvbox",
+		"tokyo-night"
+	],
+	"license": "MIT",
+	"author": "buildinginators",
+	"homepage": "https://github.com/heinz-evil-inc/pi-roam-gallery-themes#readme",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/heinz-evil-inc/pi-roam-gallery-themes.git"
+	},
+	"bugs": "https://github.com/heinz-evil-inc/pi-roam-gallery-themes/issues",
+	"type": "module",
+	"engines": {
+		"node": ">=26.15.1"
+	},
+	"files": [
+		"*.ts",
+		"*.tsx",
+		"*.css",
+		"art/",
+		"plugin.json",
+		"tsconfig.json",
+		"CHANGELOG.md",
+		"THIRD_PARTY_NOTICES.md"
+	],
+	"peerDependencies": {
+		"@earendil-works/pi-roam": "^1.12.0"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.3.5",
+		"@earendil-works/pi-roam": "1.12.0",
+		"@types/node": "22.19.19",
+		"playwright": "1.66.1",
+		"typescript": "7.1.1-rc"
+	},
+	"scripts": {
+		"check": "tsc -p . && pi-roam plugin check .",
+		"test": "node --test \"test/*.test.ts\"",
+		"catalog": "node scripts/catalog.ts"
+	}
+}

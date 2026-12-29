@@ -1,0 +1,17 @@
+{
+	"id": "harbor-rain",
+	"name": "Harbor Rain",
+	"scheme": "dark",
+	"added": "2026-12-28",
+	"art": "nocturne",
+	"colors": {
+		"base": "#14202b",
+		"panel": "#1f2f3d",
+		"side": "#0f1922",
+		"ink": "#e4eef5",
+		"muted": "#8c9aa6",
+		"accent": "#ff8f6b",
+		"second": "#7ad0e0",
+		"gold": "#f2cf7f"
+	}
+}

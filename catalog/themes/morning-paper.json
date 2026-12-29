@@ -1,0 +1,17 @@
+{
+	"id": "morning-paper",
+	"name": "Morning Paper",
+	"scheme": "light",
+	"added": "2026-12-28",
+	"art": "wheat",
+	"colors": {
+		"base": "#f8f6f1",
+		"panel": "#eceae2",
+		"side": "#f2efe8",
+		"ink": "#26282b",
+		"muted": "#5f6368",
+		"accent": "#a8412f",
+		"second": "#2b5f86",
+		"gold": "#7a5a12"
+	}
+}

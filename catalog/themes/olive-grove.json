@@ -1,0 +1,17 @@
+{
+	"id": "olive-grove",
+	"name": "Olive Grove",
+	"scheme": "dark",
+	"added": "2026-12-28",
+	"art": "lilies",
+	"colors": {
+		"base": "#20231a",
+		"panel": "#2d3124",
+		"side": "#191c14",
+		"ink": "#ecebdc",
+		"muted": "#a9aa92",
+		"accent": "#d8b45a",
+		"second": "#9cc3a0",
+		"gold": "#e39a76"
+	}
+}

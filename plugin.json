@@ -1,0 +1,8 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "gallery.themes",
+	"version": "1.0.0",
+	"title": "Gallery Themes",
+	"description": "Classic themes, museum art and your own images for Pi Roam, with VS Code theme import and new themes that arrive without updating.",
+	"requires": ["pi.chrome", "pi.commands", "pi.harness", "pi.preferences"]
+}
