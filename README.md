@@ -9,10 +9,10 @@ Classic themes, museum art and your own images for [Pi Roam](https://pi.dev/roam
 In Pi Roam press **Cmd+K** (Ctrl+K), open **Plugins**, choose **Add plugin** and paste:
 
 ```text
-npm:pi-roam-gallery-themes
+git:github.com/heinz-evil-inc/pi-roam-gallery-themes@stable
 ```
 
-Or in a terminal: `pi-roam plugin install npm:pi-roam-gallery-themes`. Then click the palette in the top bar. It needs Pi Roam 1.12 or later.
+Then click the palette in the top bar. It needs Pi Roam 1.12 or later. `stable` moves only when a version is released.
 
 ## What it does
 
