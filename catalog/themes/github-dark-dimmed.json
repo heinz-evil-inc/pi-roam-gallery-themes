@@ -2,7 +2,6 @@
 	"id": "github-dark-dimmed",
 	"name": "GitHub Dark Dimmed",
 	"scheme": "dark",
-	"release": "2026-12-31",
 	"art": "sea",
 	"colors": {
 		"base": "#22272e",
@@ -15,5 +14,6 @@
 		"gold": "#96d0ff"
 	},
 	"source": "https://github.com/primer/primitives",
-	"license": "MIT"
+	"license": "MIT",
+	"added": "2026-12-31"
 }

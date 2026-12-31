@@ -2,6 +2,158 @@
 	"format": 1,
 	"themes": [
 		{
+			"id": "catppuccin-frappe",
+			"name": "Catppuccin Frappé",
+			"scheme": "dark",
+			"art": "nocturne",
+			"colors": {
+				"base": "#303446",
+				"panel": "#414559",
+				"side": "#292c3c",
+				"ink": "#c6d0f5",
+				"muted": "#aab2d1",
+				"accent": "#cda4e8",
+				"second": "#98b3f0",
+				"gold": "#e5c890"
+			},
+			"source": "https://github.com/catppuccin/palette",
+			"license": "MIT",
+			"added": "2026-12-31"
+		},
+		{
+			"id": "catppuccin-macchiato",
+			"name": "Catppuccin Macchiato",
+			"scheme": "dark",
+			"art": "nocturne",
+			"colors": {
+				"base": "#24273a",
+				"panel": "#363a4f",
+				"side": "#1e2030",
+				"ink": "#cad3f5",
+				"muted": "#a5adcb",
+				"accent": "#c6a0f6",
+				"second": "#8aadf4",
+				"gold": "#eed49f"
+			},
+			"source": "https://github.com/catppuccin/palette",
+			"license": "MIT",
+			"added": "2026-12-31"
+		},
+		{
+			"id": "everforest-light",
+			"name": "Everforest Light",
+			"scheme": "light",
+			"art": "lilies",
+			"colors": {
+				"base": "#fdf6e3",
+				"panel": "#f4f0d9",
+				"side": "#efebd4",
+				"ink": "#5c6a72",
+				"muted": "#646c63",
+				"accent": "#606d01",
+				"second": "#2c7096",
+				"gold": "#8a6300"
+			},
+			"source": "https://github.com/sainnhe/everforest-vscode",
+			"license": "MIT",
+			"added": "2026-12-31"
+		},
+		{
+			"id": "github-dark-dimmed",
+			"name": "GitHub Dark Dimmed",
+			"scheme": "dark",
+			"art": "sea",
+			"colors": {
+				"base": "#22272e",
+				"panel": "#2d333b",
+				"side": "#1c2128",
+				"ink": "#adbac7",
+				"muted": "#919ca6",
+				"accent": "#dcbdfb",
+				"second": "#6cb6ff",
+				"gold": "#96d0ff"
+			},
+			"source": "https://github.com/primer/primitives",
+			"license": "MIT",
+			"added": "2026-12-31"
+		},
+		{
+			"id": "one-light",
+			"name": "One Light",
+			"scheme": "light",
+			"art": "wheat",
+			"colors": {
+				"base": "#fafafa",
+				"panel": "#f5f5f5",
+				"side": "#eaeaeb",
+				"ink": "#383a42",
+				"muted": "#66676b",
+				"accent": "#a626a4",
+				"second": "#3665cb",
+				"gold": "#3a7439"
+			},
+			"source": "https://github.com/akamud/vscode-theme-onelight",
+			"license": "MIT",
+			"added": "2026-12-31"
+		},
+		{
+			"id": "rose-pine-moon",
+			"name": "Rosé Pine Moon",
+			"scheme": "dark",
+			"art": "wheat",
+			"colors": {
+				"base": "#232136",
+				"panel": "#393552",
+				"side": "#2a273f",
+				"ink": "#e0def4",
+				"muted": "#a4a1b9",
+				"accent": "#ea9a97",
+				"second": "#9ccfd8",
+				"gold": "#f6c177"
+			},
+			"source": "https://github.com/rose-pine/vscode",
+			"license": "MIT",
+			"added": "2026-12-31"
+		},
+		{
+			"id": "tokyo-night-light",
+			"name": "Tokyo Night Light",
+			"scheme": "light",
+			"art": "storm",
+			"colors": {
+				"base": "#e6e7ed",
+				"panel": "#d6d8df",
+				"side": "#d6d8df",
+				"ink": "#343b59",
+				"muted": "#5b5c62",
+				"accent": "#2959aa",
+				"second": "#00667e",
+				"gold": "#385f0d"
+			},
+			"source": "https://github.com/tokyo-night/tokyo-night-vscode-theme",
+			"license": "MIT",
+			"added": "2026-12-31"
+		},
+		{
+			"id": "tokyo-night-storm",
+			"name": "Tokyo Night Storm",
+			"scheme": "dark",
+			"art": "storm",
+			"colors": {
+				"base": "#24283b",
+				"panel": "#292e42",
+				"side": "#1f2335",
+				"ink": "#c0caf5",
+				"muted": "#9396ad",
+				"accent": "#7aa2f7",
+				"second": "#7dcfff",
+				"gold": "#9ece6a"
+			},
+			"source": "https://github.com/tokyo-night/tokyo-night-vscode-theme",
+			"license": "MIT",
+			"added": "2026-12-31"
+		},
+		{
 			"id": "harbor-rain",
 			"name": "Harbor Rain",
 			"scheme": "dark",

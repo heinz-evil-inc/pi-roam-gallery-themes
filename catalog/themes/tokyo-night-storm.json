@@ -2,7 +2,6 @@
 	"id": "tokyo-night-storm",
 	"name": "Tokyo Night Storm",
 	"scheme": "dark",
-	"release": "2026-12-31",
 	"art": "storm",
 	"colors": {
 		"base": "#24283b",
@@ -15,5 +14,6 @@
 		"gold": "#9ece6a"
 	},
 	"source": "https://github.com/tokyo-night/tokyo-night-vscode-theme",
-	"license": "MIT"
+	"license": "MIT",
+	"added": "2026-12-31"
 }

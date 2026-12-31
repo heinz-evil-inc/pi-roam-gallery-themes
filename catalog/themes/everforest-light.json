@@ -2,7 +2,6 @@
 	"id": "everforest-light",
 	"name": "Everforest Light",
 	"scheme": "light",
-	"release": "2026-12-31",
 	"art": "lilies",
 	"colors": {
 		"base": "#fdf6e3",
@@ -15,5 +14,6 @@
 		"gold": "#8a6300"
 	},
 	"source": "https://github.com/sainnhe/everforest-vscode",
-	"license": "MIT"
+	"license": "MIT",
+	"added": "2026-12-31"
 }

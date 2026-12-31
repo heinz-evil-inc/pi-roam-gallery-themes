@@ -2,7 +2,6 @@
 	"id": "catppuccin-frappe",
 	"name": "Catppuccin Frappé",
 	"scheme": "dark",
-	"release": "2026-12-31",
 	"art": "nocturne",
 	"colors": {
 		"base": "#303446",
@@ -15,5 +14,6 @@
 		"gold": "#e5c890"
 	},
 	"source": "https://github.com/catppuccin/palette",
-	"license": "MIT"
+	"license": "MIT",
+	"added": "2026-12-31"
 }

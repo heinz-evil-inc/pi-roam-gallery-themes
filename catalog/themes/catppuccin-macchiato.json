@@ -2,7 +2,6 @@
 	"id": "catppuccin-macchiato",
 	"name": "Catppuccin Macchiato",
 	"scheme": "dark",
-	"release": "2026-12-31",
 	"art": "nocturne",
 	"colors": {
 		"base": "#24273a",
@@ -15,5 +14,6 @@
 		"gold": "#eed49f"
 	},
 	"source": "https://github.com/catppuccin/palette",
-	"license": "MIT"
+	"license": "MIT",
+	"added": "2026-12-31"
 }
